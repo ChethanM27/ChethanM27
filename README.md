@@ -83,8 +83,8 @@
     </td>
     <td width="50%" valign="top">
       <strong>🚑 <a href="https://github.com/ChethanM27/EmergencyRoutePrioritySystem">AI Emergency Vehicle Routing</a></strong><br/>
-      Routes ambulances by shortest path with traffic-aware rerouting, nearest-hospital lookup and voice guidance. Written up in a 15-page academic manuscript.<br/>
-      <sub>Python · Flask · Mapbox GL · OSRM · OpenStreetMap</sub>
+      Research project on priority routing for ambulances: a Dijkstra shortest-path prototype in Python, written up in a 15-page academic manuscript.<br/>
+      <sub>Python · Flask · Dijkstra</sub>
     </td>
   </tr>
 </table>
