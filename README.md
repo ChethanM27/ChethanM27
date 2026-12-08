@@ -82,9 +82,9 @@
       <sub>Python · Flask · unittest · Docker</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>🚑 <a href="https://github.com/ChethanM27/EmergencyRoutePrioritySystem">AI Emergency Vehicle Routing</a></strong><br/>
-      Research project on priority routing for ambulances: a Dijkstra shortest-path prototype in Python, written up in a 15-page academic manuscript.<br/>
-      <sub>Python · Flask · Dijkstra</sub>
+      <strong>🚑 <a href="https://github.com/ChethanM27/EmergencyRoutePrioritySystem">Emergency Vehicle Routing</a></strong><br/>
+      Click a map and it picks the hospital an ambulance reaches fastest by road, not the nearest in a straight line, with voice directions. My Dijkstra on a traffic-weighted graph cut travel time <b>16.1%</b> by rerouting around jams (500 simulated trips, none slower). 26 offline tests.<br/>
+      <sub>Python · Flask · Leaflet · OSRM · OpenStreetMap</sub>
     </td>
   </tr>
 </table>
