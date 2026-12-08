@@ -29,13 +29,13 @@
 
 ### 👨‍💻 About Me
 
-> **Dynamic and multidisciplinary Computer Science Engineer specializing in Generative AI, Full-Stack Development, and Systems Architecture.**[cite: 1]
+> **Dynamic and multidisciplinary Computer Science Engineer specializing in Generative AI, Full-Stack Development, and Systems Architecture.**
 
-* 🎓 **Education:** B.Tech in Computer Science Engineering @ MGIT (Class of 2027)[cite: 1].
-* 🚀 **Current Focus:** Architecting an AI-driven criminal investigation tracker with suspect prediction[cite: 1].
-* 🔐 **Upskilling:** Actively pursuing a CCNA certification to expand expertise in secure network design[cite: 1].
-* 🏆 **Leadership:** Strategic Advisor (Idea Club), Head of Gaming Club, and CSE Football Captain[cite: 1].
-* ⚡ **Fun Fact:** Black Belt in Taekwondo, swimmer, and active competitive programmer (TCS CodeVita)[cite: 1].
+* 🎓 **Education:** B.Tech in Computer Science Engineering @ MGIT (Class of 2027).
+* 🚀 **Current Focus:** Architecting an AI-driven criminal investigation tracker with suspect prediction.
+* 🔐 **Upskilling:** Actively pursuing a CCNA certification to expand expertise in secure network design.
+* 🏆 **Leadership:** Strategic Advisor (Idea Club), Head of Gaming Club, and CSE Football Captain.
+* ⚡ **Fun Fact:** Black Belt in Taekwondo, swimmer, and active competitive programmer (TCS CodeVita).
 
 ---
 
@@ -64,26 +64,32 @@
 
 <table width="100%">
   <tr>
-    <td width="50%">
-      <strong>🌐 LinguaFlowAI (Real-Time Translator)</strong><br/>
-      Engineered a multi-language pipeline using DeepL API, Flask, and React.js, deployed via AWS and Supabase, improving accuracy by 25% via context-aware ML[cite: 1].
+    <td width="50%" valign="top">
+      <strong>💸 <a href="https://github.com/ChethanM27/recoup">Recoup</a></strong> · <a href="https://recoup-le1x.onrender.com">Live demo</a><br/>
+      Payment-recovery agent: rules sort failures into 8 root causes and 12 safety checks run before any profit scoring. The LLM is used only where rules abstain, and its output is validated. <b>42.5% recovered vs 18.0%</b> in an untouched control group · 17/17 red-team checks pass.<br/>
+      <sub>Python · SQLite · LLM APIs · Docker · GitHub Actions · Razorpay AI Buildathon</sub>
     </td>
-    <td width="50%">
-      <strong>🚑 Hybrid AI Emergency Routing</strong><br/>
-      Designed a real-time system architecture and shortest-path algorithm to optimize emergency pathways, culminating in a 15-page academic manuscript[cite: 1].
+    <td width="50%" valign="top">
+      <strong>🕵️ <a href="https://github.com/ChethanM27/Criminal-Investigation-Tracker-with-suspect-prediction">Casework</a></strong><br/>
+      Investigation tracker that re-ranks suspects after every clue, with a "5/7 clues matched" explanation on each result. Found the model leaned ~36% on one field and redesigned scoring to 70% rules + 30% ML. ~80% top-3 accuracy, cross-validated against baselines, with a model card.<br/>
+      <sub>Django REST · React 19 · scikit-learn · JWT</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <strong>🎥 AI Video Conferencing Platform</strong><br/>
-      Developed a PyTorch prototype for speaker recognition integrated with OpenAI APIs for automated summaries; automated deployment setup by 40% via Azure and Docker[cite: 1].
+    <td width="50%" valign="top">
+      <strong>🚩 <a href="https://github.com/ChethanM27/job-scam-checker">Job Scam Checker</a></strong><br/>
+      Flags scam internship and job listings with 10 explainable rules: fee requests, early Aadhaar/bank requests, lookalike sender domains, unrealistic fresher pay. 43 unit tests · 22/24 correct with 0 false alarms on a labelled set.<br/>
+      <sub>Python · Flask · unittest · Docker</sub>
     </td>
-    <td width="50%">
-      <strong>📈 Deal Advisory Dashboard</strong><br/>
-      Built automated data visualization dashboards using Python and Tableau to analyze massive datasets and model ROI projections for early-stage startup deals[cite: 1].
+    <td width="50%" valign="top">
+      <strong>🚑 <a href="https://github.com/ChethanM27/EmergencyRoutePrioritySystem">AI Emergency Vehicle Routing</a></strong><br/>
+      Routes ambulances by shortest path with traffic-aware rerouting, nearest-hospital lookup and voice guidance. Written up in a 15-page academic manuscript.<br/>
+      <sub>Python · Flask · Mapbox GL · OSRM · OpenStreetMap</sub>
     </td>
   </tr>
 </table>
+
+**Also built:** LinguaFlowAI, a real-time translator (DeepL API, Flask, React, AWS, Supabase) · an AI video-conferencing prototype with speaker recognition and automated summaries (PyTorch, OpenAI API, Azure, Docker) · deal-advisory dashboards modelling ROI for early-stage startups (Python, Tableau).
 
 ---
 
